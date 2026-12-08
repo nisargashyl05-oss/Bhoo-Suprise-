@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5f8"/>
+      <stop offset="50%" stop-color="#ffdce8"/>
+      <stop offset="100%" stop-color="#f3c6d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg5)"/>
+  <!-- Double Hearts -->
+  <path d="M265 320 C265 320 185 268 185 215 C185 186 208 166 233 166 C250 166 260 177 265 188 C270 177 280 166 297 166 C322 166 345 186 345 215 C345 268 265 320 265 320 Z" fill="#ff8fab" stroke="#fff" stroke-width="5"/>
+  <path d="M350 345 C350 345 290 306 290 266 C290 245 307 230 326 230 C338 230 346 238 350 247 C354 238 362 230 374 230 C393 230 410 245 410 266 C410 306 350 345 350 345 Z" fill="#fb6f92" stroke="#fff" stroke-width="5" opacity="0.92"/>
+  <path d="M445 140 L452 158 L470 165 L452 172 L445 190 L438 172 L420 165 L438 158 Z" fill="#fff"/>
+  <rect x="120" y="405" width="360" height="86" rx="22" fill="#ffffff" opacity="0.84"/>
+  <text x="300" y="442" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#9d4466">Memory Photo 5</text>
+  <text x="300" y="472" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b56576">Replace in public/images/memory-5.svg</text>
+</svg>

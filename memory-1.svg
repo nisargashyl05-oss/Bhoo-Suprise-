@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe4ef"/>
+      <stop offset="50%" stop-color="#ffd1e3"/>
+      <stop offset="100%" stop-color="#f8bbd0"/>
+    </linearGradient>
+    <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d0c5"/>
+      <stop offset="50%" stop-color="#e5989b"/>
+      <stop offset="100%" stop-color="#b56576"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg1)"/>
+  <circle cx="110" cy="110" r="70" fill="#ffffff" opacity="0.35"/>
+  <circle cx="500" cy="480" r="95" fill="#ffffff" opacity="0.3"/>
+  <!-- Sparkles -->
+  <path d="M120 210 L126 226 L142 232 L126 238 L120 254 L114 238 L98 232 L114 226 Z" fill="#fff"/>
+  <path d="M470 140 L478 160 L498 168 L478 176 L470 196 L462 176 L442 168 L462 160 Z" fill="#fff"/>
+  <path d="M450 380 L455 392 L467 397 L455 402 L450 414 L445 402 L433 397 L445 392 Z" fill="#fff"/>
+  <!-- Cute Crown -->
+  <path d="M210 270 L235 190 L275 235 L300 175 L325 235 L365 190 L390 270 Z" fill="url(#gold1)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="206" y="270" width="188" height="22" rx="10" fill="url(#gold1)" stroke="#fff" stroke-width="4"/>
+  <circle cx="235" cy="186" r="8" fill="#fff"/>
+  <circle cx="300" cy="170" r="10" fill="#fff"/>
+  <circle cx="365" cy="186" r="8" fill="#fff"/>
+  <!-- Heart -->
+  <path d="M300 355 C300 355 258 328 258 302 C258 288 270 278 283 278 C292 278 298 284 300 290 C302 284 308 278 317 278 C330 278 342 288 342 302 C342 328 300 355 300 355 Z" fill="#ff7aa2" opacity="0.85"/>
+  <!-- Label -->
+  <rect x="120" y="405" width="360" height="86" rx="22" fill="#ffffff" opacity="0.82"/>
+  <text x="300" y="442" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#9d4466">Memory Photo 1</text>
+  <text x="300" y="472" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b56576">Replace in public/images/memory-1.svg</text>
+</svg>
